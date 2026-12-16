@@ -1,3 +1,4 @@
 {
-  "disable-external-data-checker": true
+  "disable-external-data-checker": true,
+  "end-of-life": "This Flatpak is no longer maintained. For alternatives, see: https://flathub.org/en/apps/org.desktop_plus.desktop-plus"
 }
